@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Classic Pandesal (10pcs)",
+        "price": 50,
+        "category": "Breads",
+        "description": "Soft and fluffy Filipino breakfast staple, baked fresh every morning.",
+        "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 2,
+        "name": "Ube Cheese Pandesal",
+        "price": 15,
+        "category": "Breads",
+        "description": "Premium Ube Halaya filling with melted cheese in every bite.",
+        "image": "https://images.unsplash.com/photo-1589367920969-ab8e0509aae2?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 3,
+        "name": "Glazed Donut Hole",
+        "price": 5,
+        "category": "Donuts",
+        "description": "Sweet, bite-sized donuts coated in our secret glaze.",
+        "image": "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 4,
+        "name": "Classic Milk Tea",
+        "price": 85,
+        "category": "Drinks",
+        "description": "Smooth black tea with creamy milk and chewy pearls.",
+        "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 5,
+        "name": "Strawberry Fruit Soda",
+        "price": 65,
+        "category": "Drinks",
+        "description": "Refreshing fizzy soda with real strawberry chunks.",
+        "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&q=80&w=400"
+    }
+]
