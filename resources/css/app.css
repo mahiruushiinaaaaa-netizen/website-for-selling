@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    @import url('https://fonts.bunny.net/css?family=outfit:400,500,600,700,800');
+    
+    body {
+        @apply bg-stone-50 text-stone-900 selection:bg-bakery-200 dark:bg-zinc-950 dark:text-stone-100;
+    }
+}
+
+@layer components {
+    .glass {
+        @apply bg-white/70 backdrop-blur-md border border-white/20 dark:bg-zinc-900/70 dark:border-zinc-800/20;
+    }
+    
+    .card-premium {
+        @apply glass rounded-[2rem] shadow-xl shadow-stone-200/50 dark:shadow-none;
+    }
+
+    .btn-premium {
+        @apply px-6 py-3 bg-bakery-600 hover:bg-bakery-700 text-white font-bold rounded-2xl shadow-lg shadow-bakery-600/20 transition-all transform hover:-translate-y-0.5 active:scale-95;
+    }
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
